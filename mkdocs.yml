@@ -1,0 +1,92 @@
+# Project information
+site_name: myy1966's Home Page
+site_url: https://myy1966.github.io/
+site_description: Some notes and projects of myy1966
+site_author: myy1966
+
+# Repository
+repo_name: myy1966/myy1966.github.io
+repo_url: https://github.com/myy1966/myy1966.github.io
+
+# Copyright
+copyright: Copyright &copy; 2026 - Present
+
+# Configuration
+theme:
+  name: material
+  custom_dir: overrides
+  language: zh
+  features:
+    - content.code.copy
+    - content.code.select
+    - navigation.instant
+    - navigation.top
+    - navigation.tabs
+    - navigation.sections
+    - toc.follow
+    - search.suggest
+    - search.highlight
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: black
+      accent: indigo
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  icon:
+    logo: material/book-open-page-variant
+
+# Plugins
+plugins:
+  - blog
+  - search:
+      lang:
+        - en
+        - zh
+
+# Additional configuration
+extra:
+  generator: false
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/myy1966
+
+# Extensions
+markdown_extensions:
+  - pymdownx.highlight
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.arithmatex:
+      generic: true
+  - pymdownx.emoji:
+      emoji_index: !!python/name:pymdownx.emoji.twemoji
+      emoji_generator: !!python/name:pymdownx.emoji.to_svg
+  - tables
+  - admonition
+  - pymdownx.details
+  - attr_list
+  - toc:
+      permalink: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.mark
+  - footnotes
+  - abbr
+  - md_in_html
+
+# Page tree
+nav:
+  - 首页: index.md
+  - 关于: about.md
+  - 项目: projects.md
+  - 博客:
+    - blog/index.md
